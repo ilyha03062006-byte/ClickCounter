@@ -1,0 +1,5 @@
+Описание ресурсов проекта ClickCounter:
+1. Строковые ресурсы (strings.xml): app_name, title_text, subtitle_text, hint_counter_name, initial_count, btn_add_click, btn_reset, icon_description.
+2. Цветовые ресурсы (colors.xml): screen_background, title_color, subtitle_color, primary_blue, reset_gray, white, black.
+3. Изображение (res/drawable): векторная иконка ic_counter.xml (значок плюса в синем круге), отображается в ImageView.
+4. Стиль (themes.xml): создан пользовательский стиль AppTitleStyle (размер 30sp, жирный шрифт, цвет @color/title_color), применён к заголовку tvTitle.

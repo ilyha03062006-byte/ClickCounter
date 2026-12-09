@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ClickCounter</string>
+    <string name="title_text">Счётчик кликов</string>
+    <string name="subtitle_text">Учёт нажатий и подходов</string>
+    <string name="hint_counter_name">Название подсчёта (например, Подходы)</string>
+    <string name="initial_count">0</string>
+    <string name="btn_add_click">+1 Клик</string>
+    <string name="btn_reset">Сбросить</string>
+    <string name="icon_description">Иконка счётчика</string>
+</resources>
