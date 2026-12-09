@@ -1,3 +1,4 @@
+// Обновление проекта для ПР №8
 package com.example.clickcounter
 
 import android.os.Bundle
